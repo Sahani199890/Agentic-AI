@@ -1,0 +1,9 @@
+langchain-core
+langchain-groq
+python-dotenv
+grandalf
+FastMCP
+langchain-mcp-adapters
+ddgs
+langchain-community
+langchain
